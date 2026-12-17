@@ -1,0 +1,9 @@
+python/
+__pycache__/
+app/*.enc
+app/enphase_session.json
+app/salesforce_session.json
+app/templates.json
+app/tool_user.json
+app/github_token.txt
+app/.update_sha
